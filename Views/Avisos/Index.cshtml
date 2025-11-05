@@ -1,0 +1,138 @@
+@{
+    ViewData["Title"] = "Mural de Avisos";
+}
+
+<div class="mural-container">
+    <div class="mural-header">
+        <h1>Mural de Avisos</h1>
+        <p class="subtitulo">Comunicados e informações do condomínio</p>
+    </div>
+
+    <!-- AVISO 1 -->
+    <div class="aviso-card">
+        <div class="aviso-header">
+            <div class="autor-info">
+                <div class="autor-bolinha">M</div>
+                <div>
+                    <span class="autor-nome">Maria Santos</span>
+                    <span class="autor-cargo">Síndica</span>
+                </div>
+            </div>
+            <div class="aviso-detalhes">
+                <span class="aviso-tempo">Há 2 horas</span>
+                <span class="aviso-tag tag-manutencao">Manutenção</span>
+            </div>
+        </div>
+        <div class="aviso-body">
+            <h2>Manutenção programada do elevador</h2>
+            <p>Informamos que o elevador social passará por manutenção preventiva no dia 15/11, das 8h às 17h. Pedimos a compreensão de todos.</p>
+        </div>
+    </div>
+
+    <!-- AVISO 2 -->
+    <div class="aviso-card">
+        <div class="aviso-header">
+            <div class="autor-info">
+                <div class="autor-bolinha">J</div>
+                <div>
+                    <span class="autor-nome">João Oliveira</span>
+                    <span class="autor-cargo">Gestor</span>
+                </div>
+            </div>
+            <div class="aviso-detalhes">
+                <span class="aviso-tempo">Há 1 dia</span>
+                <span class="aviso-tag tag-evento">Evento</span>
+            </div>
+        </div>
+        <div class="aviso-body">
+            <h2>Reunião de Condomínio - 20/11</h2>
+            <p>Convocamos todos os condôminos para a reunião ordinária que acontecerá no dia 20/11 às 19h no salão de festas. Pauta: aprovação de orçamento 2026 e reformas.</p>
+        </div>
+    </div>
+
+    <!-- AVISO 3 -->
+    <div class="aviso-card">
+        <div class="aviso-header">
+            <div class="autor-info">
+                <div class="autor-bolinha">M</div>
+                <div>
+                    <span class="autor-nome">Maria Santos</span>
+                    <span class="autor-cargo">Síndica</span>
+                </div>
+            </div>
+            <div class="aviso-detalhes">
+                <span class="aviso-tempo">Há 3 dias</span>
+                <span class="aviso-tag tag-comunicacao">Comunicado</span>
+            </div>
+        </div>
+        <div class="aviso-body">
+            <h2>Nova Política para Animais de Estimação</h2>
+            <p>A partir de 01/12, todos os animais de estimação deverão estar cadastrados na administração. É obrigatório o uso de coleira nas áreas comuns. Vamos manter nosso condomínio organizado e agradável para todos!</p>
+        </div>
+    </div>
+
+    <!-- AVISO 4 -->
+    <div class="aviso-card">
+        <div class="aviso-header">
+            <div class="autor-info">
+                <div class="autor-bolinha">J</div>
+                <div>
+                    <span class="autor-nome">João Oliveira</span>
+                    <span class="autor-cargo">Gestor</span>
+                </div>
+            </div>
+            <div class="aviso-detalhes">
+                <span class="aviso-tempo">Há 5 dias</span>
+                <span class="aviso-tag tag-aviso">Aviso</span>
+            </div>
+        </div>
+        <div class="aviso-body">
+            <h2>Atenção: Horários da Piscina</h2>
+            <p>Lembramos que a piscina está disponível das 8h às 20h. Após esse horário, por favor, respeitem o silêncio. A colaboração de todos é fundamental!</p>
+        </div>
+    </div>
+
+    <!-- BOTÃO CENTRALIZADO -->
+    <div class="mural-footer">
+        <button class="ver-anteriores" id="btnVerAntigos">Ver avisos anteriores</button>
+    </div>
+
+    <!-- AVISOS ANTIGOS (exemplo; escondidos) -->
+    <div id="avisosAntigos" style="display:none;">
+        <div class="aviso-card">
+            <div class="aviso-header">
+                <div class="autor-info">
+                    <div class="autor-bolinha">M</div>
+                    <div>
+                        <span class="autor-nome">Maria Santos</span>
+                        <span class="autor-cargo">Síndica</span>
+                    </div>
+                </div>
+                <div class="aviso-detalhes">
+                    <span class="aviso-tempo">Há 10 dias</span>
+                    <span class="aviso-tag tag-manutencao">Manutenção</span>
+                </div>
+            </div>
+            <div class="aviso-body">
+                <h2>Limpeza de Piscina</h2>
+                <p>A piscina do condomínio será limpa na próxima terça-feira das 9h às 12h.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    const btn = document.getElementById("btnVerAntigos");
+    const antigos = document.getElementById("avisosAntigos");
+
+    btn.addEventListener("click", () => {
+        if (!antigos) return;
+        if (antigos.style.display === "none" || antigos.style.display === "") {
+            antigos.style.display = "block";
+            btn.textContent = "Ocultar avisos anteriores";
+        } else {
+            antigos.style.display = "none";
+            btn.textContent = "Ver avisos anteriores";
+        }
+    });
+</script>

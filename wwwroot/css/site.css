@@ -1,0 +1,162 @@
+/* === BASE === */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f2f6fa;
+    margin: 0;
+    padding: 20px;
+}
+
+/* CONTAINER */
+.mural-container {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 26px;
+    border-radius: 16px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* CABEÇALHO */
+.mural-header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.mural-header h1 {
+    margin: 0;
+    color: #213a66;
+    font-size: 1.6rem; /* reduzido (era maior) */
+    font-weight: 700;
+}
+
+.subtitulo {
+    color: #555;
+    margin-top: 6px;
+    font-size: 0.95rem;
+}
+
+/* CARTÕES */
+.aviso-card {
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 18px;
+    background: #fafafa;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+}
+
+.aviso-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+/* AUTOR (BOLINHA + NOME) */
+.autor-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.autor-bolinha {
+    background-color: #bfe9ff; /* azul claro */
+    color: #024b70; /* contraste */
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+.autor-nome {
+    display: block;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.autor-cargo {
+    display: block;
+    color: #666;
+    font-size: 12.5px;
+}
+
+/* DETALHES E TAG */
+.aviso-detalhes {
+    text-align: right;
+}
+
+.aviso-tempo {
+    color: #888;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.aviso-tag {
+    padding: 5px 10px;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+/* CORES DAS TAGS */
+.tag-manutencao { background-color: #f57c00; } /* laranja */
+.tag-evento { background-color: #2196f3; } /* azul */
+.tag-comunicacao { background-color: #7cb342; } /* verde maçã */
+.tag-aviso { background-color: #e53935; } /* vermelho */
+
+/* CORPO DO AVISO */
+.aviso-body {
+    margin-top: 12px;
+}
+
+.aviso-body h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.15rem; /* titulo menor conforme pediu */
+    color: #2b3b52;
+}
+
+.aviso-body p {
+    margin: 0;
+    color: #444;
+    line-height: 1.45;
+}
+
+/* RODAPÉ / BOTÃO */
+.mural-footer {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.ver-anteriores {
+    background-color: #2196f3;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.2s, transform 0.12s;
+    box-shadow: 0 2px 6px rgba(33,150,243,0.18);
+}
+
+.ver-anteriores:hover {
+    background-color: #1976d2;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 640px) {
+    .mural-container { padding: 18px; }
+    .autor-bolinha { width: 36px; height: 36px; font-size: 15px; }
+    .mural-header h1 { font-size: 1.4rem; }
+    .aviso-body h2 { font-size: 1.05rem; }
+    .ver-anteriores { width: 100%; }
+}
